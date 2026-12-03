@@ -22,7 +22,7 @@
     "npm": ">=11"
   },
   "devDependencies": {
-    "puppeteer-core": "^25.6.0",
+    "puppeteer-core": "^25.19.0",
     "stylelint": "^18.0.0",
     "tsx": "^4.23.15",
     "typescript": "~5.9.3"
