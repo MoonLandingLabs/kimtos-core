@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@kimtos/icons": "*",
-    "markdown-it": "^15.0.3"
+    "markdown-it": "^15.1.1"
   },
   "devDependencies": {
     "@happy-dom/global-registrator": "^21.0.4",
